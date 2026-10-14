@@ -105,6 +105,14 @@ export const research = {
 
   news: [
     {
+      date: '12 Oct 2026',
+      headline: 'Pakistan launch — L03 REEV and BEV Long Range, deliveries expected November',
+      summary:
+        "Xpeng launched the L03 in Pakistan on 12 Oct 2026 via local partner Tesla Industries, in two trims: the REEV at Rs 11.5M and the BEV Long Range at Rs 12.2M — both up from the July booking-stage prices (+Rs 800k REEV, +Rs 500k BEV). Deliveries are expected around November 2026, though the timeline may slip. Single-source, low-tier/aggregator reporting, so treat the figures as provisional.",
+      source: 'propaknews.com (PK)',
+      url: 'https://propaknews.com/news/xpeng-l03-launched-pakistan-price-range/',
+    },
+    {
       date: '11 Oct 2026',
       headline: 'L03 passes 12,000 European orders — deliveries still not started',
       summary:
