@@ -105,6 +105,22 @@ export const research = {
 
   news: [
     {
+      date: '15 Oct 2026',
+      headline: 'Spain opens L03 PowerX (range-extender) orders — first deliveries December',
+      summary:
+        "XPENG's Spanish arm opened orders for the L03 PowerX Long Range on 15 Oct, with first deliveries due December 2026. REEV drivetrain: a 178 kW rear motor plus a 1.5 L petrol generator, 215 km WLTP EV-only range and 1,017 km combined; priced from €37,500 (reported with campaigns/subsidies, so possibly not undiscounted list) carrying the DGT 'CERO' label. Fully-electric and Ultra trims follow in 2027. Secondary/aggregator-tier sourcing derived from Spanish reports, not a primary XPENG release — treat the figures as provisional pending a primary cross-check.",
+      source: 'russpain.com (ES)',
+      url: 'https://russpain.com/news/xpeng-opens-spain-orders-for-l03-range-extender-suv-108118/',
+    },
+    {
+      date: '15 Oct 2026',
+      headline: 'XPeng says autonomous tech "ready", awaiting EU approval — reconfirms NL parts warehouse',
+      summary:
+        "At a Paris event, XPeng's Alex Tang (head of International Development & Services) said the autonomous-driving system is 'ready… the car is ready', with a hoped-for introduction early next year if regulators approve. The same report reconfirms 300+ dealerships across 30+ European markets and a parts warehouse in the Netherlands with a 48-hour delivery commitment. Largely a restatement of the known Q1-2027 EU activation plan; the fresh quote and the NL parts-warehouse detail are the new elements.",
+      source: 'CGTN (EU)',
+      url: 'https://newseu.cgtn.com/news/2026-10-15/Chinese-car-companies-building-networks-in-Europe-1RgtKc4v8uk/p.html',
+    },
+    {
       date: '12 Oct 2026',
       headline: 'Pakistan launch — L03 REEV and BEV Long Range, deliveries expected November',
       summary:
