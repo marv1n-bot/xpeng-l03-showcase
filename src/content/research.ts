@@ -106,6 +106,14 @@ export const research = {
   news: [
     {
       date: '15 Oct 2026',
+      headline: 'XPENG brings Google Play to its AI cockpits from early 2027',
+      summary:
+        "XPENG announced a native Google Play integration for its Android Automotive-based cockpits, going live in early 2027 — hundreds of car-optimised apps from 100+ countries alongside its multilingual voice assistant. It extends the existing Google Maps Auto SDK deal; XPENG has not named which models or markets get it (the Danish L03 configurator still lists its own 'XPENG App Store' as of 15 Oct). Not L03-specific, but directly relevant to the L03's XOS 6 + Google Maps infotainment.",
+      source: 'XPENG Newsroom / zecar.com / xpeng.guru',
+      url: 'https://www.xpeng.com/pressroom/news/01a1446eef56a12024aa8a02829e01ed',
+    },
+    {
+      date: '15 Oct 2026',
       headline: 'Spain opens L03 PowerX (range-extender) orders — first deliveries December',
       summary:
         "XPENG's Spanish arm opened orders for the L03 PowerX Long Range on 15 Oct, with first deliveries due December 2026. REEV drivetrain: a 178 kW rear motor plus a 1.5 L petrol generator, 215 km WLTP EV-only range and 1,017 km combined; priced from €37,500 (reported with campaigns/subsidies, so possibly not undiscounted list) carrying the DGT 'CERO' label. Fully-electric and Ultra trims follow in 2027. Secondary/aggregator-tier sourcing derived from Spanish reports, not a primary XPENG release — treat the figures as provisional pending a primary cross-check.",
