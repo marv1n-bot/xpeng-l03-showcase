@@ -105,6 +105,14 @@ export const research = {
 
   news: [
     {
+      date: '16 Oct 2026',
+      headline: "Turing AI chips hit the accelerator for the XPeng L03",
+      summary:
+        "Computer Weekly covers XPeng's in-house Turing AI chips shipping in the production L03, with the Ultra trim running three of them for 2,250 TOPS; it also restates the 0.228 drag coefficient, the WLTP figures (520 km BEV, 1,000+ km EREV) and the NGP/VLA 2.0 stack. A mainstream enterprise-tech outlet picking up the L03's in-house-silicon angle rather than a new spec.",
+      source: 'Computer Weekly',
+      url: 'https://www.computerweekly.com/news/366652292/Turing-AI-chips-hit-accelerator-for-XPENG-L03',
+    },
+    {
       date: '15 Oct 2026',
       headline: 'XPENG brings Google Play to its AI cockpits from early 2027',
       summary:
