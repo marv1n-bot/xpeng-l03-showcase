@@ -105,6 +105,14 @@ export const research = {
 
   news: [
     {
+      date: '18 Oct 2026',
+      headline: "Stuff.tv takes a passenger-seat NGP ride through Paris — rates it a match for Tesla FSD",
+      summary:
+        "Rob Clymo rides in an L03 running NGP/VLA 2.0 through Paris traffic at the motor show, driven by an Xpeng engineer — he had previously tried NGP in China. Roughly half an hour of semi-anarchic Paris streets with no interventions or jolts; he calls the system's composure impressive and rates it at least a match for Tesla's FSD (Tesla Assisted Driving). Ride-along impressions, not an extended road test — no new specs.",
+      source: 'Stuff.tv',
+      url: 'https://www.stuff.tv/features/i-took-the-xpeng-l03-on-a-tour-of-paris-and-it-was-a-stress-free-first-drive-heres-why/',
+    },
+    {
       date: '16 Oct 2026',
       headline: "Turing AI chips hit the accelerator for the XPeng L03",
       summary:
@@ -706,6 +714,15 @@ export const research = {
     headline:
       "The L03 is weeks old in most markets, so most published pieces are launch previews rather than extended road tests. A handful of outlets have done actual test drives or ride-alongs — real-world range testing hasn't been published yet.",
     items: [
+      {
+        date: '18 Oct 2026',
+        outlet: 'Stuff.tv',
+        author: 'Rob Clymo',
+        kind: 'Ride-along',
+        summary:
+          "Passenger-seat NGP/VLA 2.0 ride through Paris traffic at the motor show, driven by an Xpeng engineer — about half an hour with no interventions or jolts. Clymo calls it at least a match for Tesla's FSD and says it left him in no doubt the system is ready for any city-driving challenge. A ride-along, not a full road test.",
+        url: 'https://www.stuff.tv/features/i-took-the-xpeng-l03-on-a-tour-of-paris-and-it-was-a-stress-free-first-drive-heres-why/',
+      },
       {
         date: '8 Oct 2026',
         outlet: 'AutoWeek (NL)',
