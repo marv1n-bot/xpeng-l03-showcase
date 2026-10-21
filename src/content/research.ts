@@ -105,6 +105,30 @@ export const research = {
 
   news: [
     {
+      date: '20 Oct 2026',
+      headline: 'European L03 customer deliveries have begun — first car handed over in Paris',
+      summary:
+        "Xpeng CEO He Xiaopeng personally handed the first European-market L03 to a French customer in Paris on 13 Oct, announced 20 Oct — Europe moving past dealer stock into actual customer handover, and superseding the 11 Oct 'deliveries still not started' line. Corroborated across CnEVPost, XPulse and elbilradar.com; no new specs or pricing. Spain is the exception on timing (see the 15 Oct entry — REEV only from December, fully-electric and Ultra into 2027), and the NL market still has no delivery-start news.",
+      source: 'CnEVPost / XPulse / elbilradar.com',
+      url: 'https://cnevpost.com/2026/10/20/xpeng-starts-mona-l03-deliveries-europe/',
+    },
+    {
+      date: '20 Oct 2026',
+      headline: 'Portugal — L03 pre-reservations open, EREV from €32,700 +VAT',
+      summary:
+        "Portugal opened L03 pre-reservations (€250 deposit), with the EREV listed from €32,700 +VAT on Caetano's page and from €28,812 +VAT on a Grupo Filinto Mota campaign (14–31 Oct); the two dealer pages do not explain the gap and neither is independent. Only the EREV is confirmed for Portugal so far — the fully-electric version's timing is unconfirmed, with outlets split between late 2026 and early 2027 — and there is no official Xpeng Portugal order or delivery date.",
+      source: 'eletrificados.pt (PT)',
+      url: 'https://eletrificados.pt/noticias/o-xpeng-l03-ja-tem-pre-reserva-em-portugal-desde-32-700-euros-mais-iva-com-autonomia-combinada-ate-1-000-km',
+    },
+    {
+      date: '20 Oct 2026',
+      headline: 'MONA-series cumulative deliveries pass 350,000',
+      summary:
+        "Xpeng's MONA line — the L03 and its M03 sibling — has passed 350,000 cumulative deliveries since launch, with the M03 the best-selling BEV sedan in the 100,000–200,000 RMB band for 24 straight months. China-only, no direct EU/NL read-through.",
+      source: 'Gasgoo / IT Home',
+      url: 'https://autonews.gasgoo.com/articles/ev/xpeng-mona-series-cumulative-deliveries-top-350000-units-2111348975919054849',
+    },
+    {
       date: '18 Oct 2026',
       headline: "Stuff.tv takes a passenger-seat NGP ride through Paris — rates it a match for Tesla FSD",
       summary:
@@ -154,9 +178,9 @@ export const research = {
     },
     {
       date: '11 Oct 2026',
-      headline: 'L03 passes 12,000 European orders — deliveries still not started',
+      headline: 'L03 passes 12,000 European orders — deliveries had not yet started',
       summary:
-        "At a Paris media event, Xpeng CEO He Xiaopeng said the L03 has drawn 12,136 orders in Europe in under three months since the July launch — and confirmed European customer deliveries have NOT yet begun (Xpeng's German arm had said on 2 Oct the car reaches dealers 'this month'; a 30 Sep Xpeng statement said it was 'preparing to begin its first deliveries'). Dealer stock arriving (see the 3 Oct France entry) is not yet customer handover.",
+        "At a Paris media event, Xpeng CEO He Xiaopeng said the L03 has drawn 12,136 orders in Europe in under three months since the July launch — and confirmed European customer deliveries have NOT yet begun (Xpeng's German arm had said on 2 Oct the car reaches dealers 'this month'; a 30 Sep Xpeng statement said it was 'preparing to begin its first deliveries'). Dealer stock arriving (see the 3 Oct France entry) was not yet customer handover. SUPERSEDED 20 Oct: customer deliveries have since begun (see the 20 Oct entry).",
       source: 'eletric-vehicles.com',
       url: 'https://eletric-vehicles.com/xpeng/xpeng-says-l03-suv-has-drawn-over-12000-orders-in-europe-since-july-launch/',
     },
