@@ -105,6 +105,22 @@ export const research = {
 
   news: [
     {
+      date: '21 Oct 2026',
+      headline: 'Denmark — Google Maps/Play "not planned at present" for pre-L03 models',
+      summary:
+        "XPENG Denmark indicates the native Google Maps / Google Play integration is 'not planned at present' for its pre-L03 models — i.e. the existing G6/G9/P7+ line — clarifying that the Google Play deal announced 15 Oct (see that entry) is a going-forward cockpit integration rather than a retrofit for cars already sold. The L03 itself is unaffected (it ships the XOS 6 + Google Maps cockpit), but it sets expectations for existing owners in Denmark.",
+      source: 'xpeng.guru',
+      url: 'https://xpeng.guru/news/xpeng-google-maps-existing-models/',
+    },
+    {
+      date: '19 Oct 2026',
+      headline: 'Context — an L05 among ~2,000 XPengs in a Guangzhou→Europe shipment',
+      summary:
+        "A shipment of roughly 2,000 XPeng vehicles left Guangzhou for Europe including an L05 — the L03's larger Mona-series sibling. Context only: it is an L05, not an L03, but it confirms the Mona family is expanding into European logistics ahead of the L03 delivery ramp.",
+      source: 'xpev.net',
+      url: 'https://xpev.net/global/updates/',
+    },
+    {
       date: '20 Oct 2026',
       headline: 'European L03 customer deliveries have begun — first car handed over in Paris',
       summary:
