@@ -1,37 +1,23 @@
 {
-  "generatedAt": "2026-10-23T07:02:40.129Z",
+  "generatedAt": "2026-10-24T07:02:44.490Z",
   "strips": [
     {
       "query": "xpeng l03",
       "label": "XPeng L03",
       "videos": [
         {
+          "videoId": "Q9ob3UPfjKQ",
+          "title": "I Tested XPeng L03 NGP on Paris Streets",
+          "channelTitle": "Owner Diaries by Hugo",
+          "thumbnailUrl": "https://i.ytimg.com/vi/Q9ob3UPfjKQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDqCY03vkTHTqIlCDSwVjdAbqxzvA",
+          "publishedText": "18h ago"
+        },
+        {
           "videoId": "ejhP0IUO5WE",
-          "title": "Xpeng L03 review | The L03 is a compact electric SUV available in both single- & dual-motor formats",
+          "title": "Xpeng L03 review | In-depth review of the Xpeng L03, everything you need to know before buying",
           "channelTitle": "CompleteCar.ie",
-          "thumbnailUrl": "https://i.ytimg.com/vi/ejhP0IUO5WE/hq720_custom_1.jpg?sqp=CPCL7NYG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAlutcbafIqTbodkHDiJ3Xe5crh7g",
-          "publishedText": "4d ago"
-        },
-        {
-          "videoId": "R0ZJizD5s8M",
-          "title": "Xpeng L03 2027 POV Test Drive | Performance Ultra 431 hp AWD",
-          "channelTitle": "CarStan POV Driving",
-          "thumbnailUrl": "https://i.ytimg.com/vi/R0ZJizD5s8M/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCgCMjW-_OxhOYlpkCLmlRe1f0iHA",
-          "publishedText": "3d ago"
-        },
-        {
-          "videoId": "8vXhDpauClA",
-          "title": "Is the XPENG L05 Really Worth the Upgrade Over the L03?",
-          "channelTitle": "EV MarketPulse",
-          "thumbnailUrl": "https://i.ytimg.com/vi/8vXhDpauClA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1C8kkFWg3aWzqhBPC_s9z9A6Isw",
-          "publishedText": "1d ago"
-        },
-        {
-          "videoId": "gsL21hRfQFU",
-          "title": "2027 New Xpeng Mona L03 Max | New Arrival EV 🔥🔥🔥",
-          "channelTitle": "CarPro TV",
-          "thumbnailUrl": "https://i.ytimg.com/vi/gsL21hRfQFU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBgpQAfkxS71LAKozPw4s7qUhnXUQ",
-          "publishedText": "16h ago"
+          "thumbnailUrl": "https://i.ytimg.com/vi/ejhP0IUO5WE/hq720_custom_2.jpg?sqp=CPCu8dYG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCvyu2uvyWjDeg6WBKr-pB_834qDA",
+          "publishedText": "5d ago"
         },
         {
           "videoId": "UGupMsMN9P4",
@@ -41,25 +27,39 @@
           "publishedText": "2w ago"
         },
         {
-          "videoId": "Ahs2C19JM1k",
-          "title": "XPENG NGP Is A Real Tesla FSD Rival! Supervised Self-Driving Test Ride In The L03",
-          "channelTitle": "Out of Spec Roaming",
-          "thumbnailUrl": "https://i.ytimg.com/vi/Ahs2C19JM1k/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDehWMbN9NMYMWsjIqDwy80lnL4sQ",
-          "publishedText": "4d ago"
-        },
-        {
-          "videoId": "wBs9I5x2Si4",
-          "title": "The New 2026 Xpeng MONA L03 EV - Exterior And Interior",
-          "channelTitle": "AutoWorld",
-          "thumbnailUrl": "https://i.ytimg.com/vi/wBs9I5x2Si4/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhgIGAoYDAP&rs=AOn4CLBQajfnUqEgNl1rvgh_kQ6qShK0zw",
-          "publishedText": "19h ago"
-        },
-        {
           "videoId": "ZpL9rl754UI",
           "title": "THE NEW Xpeng L03 IS MUCH BETTER THAN I EXPECTED! SHOULD VW BE WORRIED??",
           "channelTitle": "KRIS RIFA ELECTRIC",
           "thumbnailUrl": "https://i.ytimg.com/vi/ZpL9rl754UI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDdm-arO51DWBycPp1HP02sjlRH8Q",
           "publishedText": "2w ago"
+        },
+        {
+          "videoId": "gsL21hRfQFU",
+          "title": "The 2027 Xpeng Mona L03 Max Is Finally Here | Exclusive Walkthrough 🔥",
+          "channelTitle": "CarPro TV",
+          "thumbnailUrl": "https://i.ytimg.com/vi/gsL21hRfQFU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBgpQAfkxS71LAKozPw4s7qUhnXUQ",
+          "publishedText": "1d ago"
+        },
+        {
+          "videoId": "ieFVRLClg2E",
+          "title": "Xpeng L03 Dynamic Review: All Look and No Good?",
+          "channelTitle": "CarMan",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ieFVRLClg2E/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAY9Q6Gzl05SjMUmiI6FCErCwGmtg",
+          "publishedText": "2mo ago"
+        },
+        {
+          "videoId": "8vXhDpauClA",
+          "title": "Is the XPENG L05 Really Worth the Upgrade Over the L03?",
+          "channelTitle": "EV MarketPulse",
+          "thumbnailUrl": "https://i.ytimg.com/vi/8vXhDpauClA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1C8kkFWg3aWzqhBPC_s9z9A6Isw",
+          "publishedText": "2d ago"
+        },
+        {
+          "videoId": "R0ZJizD5s8M",
+          "title": "Xpeng L03 2027 POV Test Drive | Performance Ultra 431 hp AWD",
+          "channelTitle": "CarStan POV Driving",
+          "thumbnailUrl": "https://i.ytimg.com/vi/R0ZJizD5s8M/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCgCMjW-_OxhOYlpkCLmlRe1f0iHA",
+          "publishedText": "4d ago"
         }
       ]
     },
@@ -68,6 +68,41 @@
       "label": "XPeng VLA 2",
       "videos": [
         {
+          "videoId": "Cw1xi_usE9s",
+          "title": "XPeng’s $25K SUV Is Bigger Than a Model Y & Going Global (56 COUNTRIES)",
+          "channelTitle": "The Electric Viking",
+          "thumbnailUrl": "https://i.ytimg.com/vi/Cw1xi_usE9s/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjJs97A6NzBvB2djMdrWWh3g1MPw",
+          "publishedText": "2h ago"
+        },
+        {
+          "videoId": "MVbhHUKUDFU",
+          "title": "XPENG X9 DRIVE & CHAT WITH RACHAEL from Forest Gate XPeng, Market Harborough - Auto Park Assist Test",
+          "channelTitle": "Xplore Xpeng - Michael Saville",
+          "thumbnailUrl": "https://i.ytimg.com/vi/MVbhHUKUDFU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDrNsgo3F990k_auSPvDDPsR0a7Zw",
+          "publishedText": "57 min ago"
+        },
+        {
+          "videoId": "0yv4qSkGvJY",
+          "title": "Xpeng VLA 2.0 Test Drive: City Streets of Guangzhou, China | Xpeng GX",
+          "channelTitle": "Ludicrous Feed",
+          "thumbnailUrl": "https://i.ytimg.com/vi/0yv4qSkGvJY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB5eQnl3fkgvJE11L5djGtqFj5cPg",
+          "publishedText": "3mo ago"
+        },
+        {
+          "videoId": "VwII333AP7g",
+          "title": "VLA 2.0 vs. FSD in Amsterdam Part 1: XPENG L03",
+          "channelTitle": "Larry Evans",
+          "thumbnailUrl": "https://i.ytimg.com/vi/VwII333AP7g/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIE0oTDAP&rs=AOn4CLCzPl-lE1B6jFkCr9MzjwZ_1fTcYQ",
+          "publishedText": "3w ago"
+        },
+        {
+          "videoId": "egs_P0bO2AE",
+          "title": "Real-World Test in Netherlands XPENG NGP vs Tesla FSD",
+          "channelTitle": "XPENG",
+          "thumbnailUrl": "https://i.ytimg.com/vi/egs_P0bO2AE/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhHIFkoZTAP&rs=AOn4CLAuLFi12sKrKTXX2xDhskoFxWr68g",
+          "publishedText": "3w ago"
+        },
+        {
           "videoId": "vHBZbXZJGic",
           "title": "Amazing! Richard Hammond on VLA 2.0",
           "channelTitle": "XPENG",
@@ -75,53 +110,18 @@
           "publishedText": "7mo ago"
         },
         {
-          "videoId": "hxPm0GL1pvk",
-          "title": "Xpeng Says its Bringing FSD (VLA 2.0) To Australia & Europe - Here's the Truth",
-          "channelTitle": "The Electric Viking",
-          "thumbnailUrl": "https://i.ytimg.com/vi/hxPm0GL1pvk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtDBTh8bbelb0w-XFKhegew_oyNw",
-          "publishedText": "2mo ago"
-        },
-        {
-          "videoId": "9oGUOMJ0u6g",
-          "title": "XPENG VLA 2.0 6.3.0  All-New Version Smoothly Overtaking a Bus",
-          "channelTitle": "XPENG",
-          "thumbnailUrl": "https://i.ytimg.com/vi/9oGUOMJ0u6g/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCfkMUNBE6p6VAGgDQ73HyzuPbtlA",
-          "publishedText": "1mo ago"
-        },
-        {
-          "videoId": "NnctkR87s7o",
-          "title": "Xpeng's NGP VLA 2.0 ride in narrow streets of Paris",
-          "channelTitle": "CarNewsChina",
-          "thumbnailUrl": "https://i.ytimg.com/vi/NnctkR87s7o/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhYIF8oZTAP&rs=AOn4CLAlFtpRzbBdjIN2e4q6qxeDojd4IQ",
-          "publishedText": "10d ago"
-        },
-        {
-          "videoId": "v-xpRJIireY",
-          "title": "XPeng VLA 2.0  — Suddenly a Horse Appears!",
-          "channelTitle": "XpengXpev",
-          "thumbnailUrl": "https://i.ytimg.com/vi/v-xpRJIireY/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhYIGUoZDAP&rs=AOn4CLCD7v5adFtGZPl-1r2aywXuxYrwWw",
+          "videoId": "0YajjmNdSnY",
+          "title": "XPENG VLA 2.0 FINALLY TESTED!! CANCEL your Tesla FSD Subscription?!",
+          "channelTitle": "CarSauce",
+          "thumbnailUrl": "https://i.ytimg.com/vi/0YajjmNdSnY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxCTYD6iXyZN0FgI1OsffVhoAOxQ",
           "publishedText": "7mo ago"
         },
         {
-          "videoId": "9mZ5Qe_5Zuw",
-          "title": "XPENG VLA 2.0 6.3.0  All-New Version: Navigating Around a Hanging Branch",
-          "channelTitle": "XPENG",
-          "thumbnailUrl": "https://i.ytimg.com/vi/9mZ5Qe_5Zuw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBVP50NG5RJIZG4TmmkSyAkzchD5A",
-          "publishedText": "1mo ago"
-        },
-        {
-          "videoId": "zaJns-J132s",
-          "title": "XPENG VLA 2.0 Drives Through Guangzhou Chaos — The Smoothest Merge Yet?  #xpeng",
-          "channelTitle": "EV BRO",
-          "thumbnailUrl": "https://i.ytimg.com/vi/zaJns-J132s/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjk34cWQ85WzL9Mnu-vI8L24GHFw",
-          "publishedText": "1mo ago"
-        },
-        {
-          "videoId": "aA7Z1hb_Br8",
-          "title": "XPENG VLA 2.0: Navigate the unseen, drive undisturbed",
-          "channelTitle": "XPENG",
-          "thumbnailUrl": "https://i.ytimg.com/vi/aA7Z1hb_Br8/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_g6AArgIigIMCAAQARhLIFooZTAP&rs=AOn4CLAPzdVjHWBvHeDsBbDRxv8vf-ggww",
-          "publishedText": "7mo ago"
+          "videoId": "EJOLnyrGGLs",
+          "title": "VLA 2.0 vs. FSD in Amsterdam Part 2: Tesla Model 3",
+          "channelTitle": "Larry Evans",
+          "thumbnailUrl": "https://i.ytimg.com/vi/EJOLnyrGGLs/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIGUoZTAP&rs=AOn4CLCcFNzNkRWVdzwpSRgG6QV-QfHkzQ",
+          "publishedText": "3w ago"
         }
       ]
     }
