@@ -386,20 +386,29 @@ export const research = {
     {
       variant: 'AWD Performance Ultra',
       market: 'Europe',
-      power: '285 kW / 388 hp, 431 Nm',
-      battery: '71.2 kWh',
+      power: '317 kW / 451 Nm',
+      battery: '71.1 kWh',
       range: '440 km WLTP',
       zeroToHundred: '4.5 s',
-      price: '€46,600 (Germany)',
+      price: '€47,990 (NL) · €46,600 (Germany)',
+    },
+    {
+      variant: 'RWD Long Range',
+      market: 'Europe',
+      power: '183 kW / 280 Nm',
+      battery: '71.1 kWh',
+      range: '520 km WLTP',
+      zeroToHundred: '—',
+      price: '€39,990 (NL)',
     },
     {
       variant: 'RWD Standard Range',
       market: 'Europe',
-      power: '180 kW / 241 hp',
-      battery: '58.3 kWh LFP',
+      power: '163 kW / 280 Nm',
+      battery: '58.2 kWh LFP',
       range: '445 km WLTP',
       zeroToHundred: '—',
-      price: '€35,600 (Germany)',
+      price: '€36,990 (NL) · €35,600 (Germany)',
     },
     {
       variant: 'PowerX (EREV)',
@@ -597,6 +606,11 @@ export const research = {
         note: "Warms the glass ahead of the driver-assist camera cluster, not the full windscreen. Secondary source (xpeng.guru).",
       },
       {
+        label: 'Warranty (Denmark)',
+        value: '7 years / 160,000 km',
+        note: 'Per the Danish market listing; 12 months of free connectivity is also included. Other markets not confirmed.',
+      },
+      {
         label: 'Optional wheels',
         value: '20" Black Edition (Performance Ultra only)',
         note: 'Adds black 20" wheels, black brake calipers and black exterior trim; standard wheels are 18"/20" depending on trim. Secondary source (xpeng.guru). Official manual confirms the rim/tire specs: 18-inch rim with 225/60 R18 (18×7J), optional 20-inch 245/45R20 (20×8J); snow chains fit the rear wheels only, in pairs, at ≤50 km/h.',
@@ -613,9 +627,9 @@ export const research = {
       },
       {
         label: 'Cargo & frunk volume',
-        value: '367–539 L rear / 44–102 L frunk, depending on source',
+        value: '367–539 L rear / 44 L frunk (AWD) or 89 L (RWD)',
         note:
-          'Wide spread across outlets, most likely reflecting different measurement conventions (VDA box method vs. fill-to-window liquid volume) rather than a real difference between cars — not fully reconciled, and not published in the official manual.',
+          'Rear cargo still shows a wide spread across outlets (VDA box method vs. fill-to-window liquid volume), not fully reconciled. The frunk split is now sourced from the EU configurator / NL brochure: 44 L on the AWD, 89 L on the RWD.',
       },
       {
         label: 'Interior comfort',
@@ -652,10 +666,10 @@ export const research = {
       confidence: 'Unresolved',
     },
     {
-      title: 'Three circulating NL retail-price claims did not hold up',
+      title: 'NL pricing ladder — settled in the official brochure, supersedes earlier claims',
       detail:
-        'Three specific NL price figures have circulated but failed verification as of Sep 2026: (1) €42,990 incl. VAT / €41,677 fiscal value for the AWD Performance trim; (2) a four-trim price ladder of €34,990 / €37,990 / €40,990 / €45,990; (3) a claim that only the Performance Ultra trim gets a dual-chip NGP setup — contradicted by the real per-trim tiering (Max 1 chip, Ultra SE 2 chips, Ultra AWD 3 chips) in the Electronics section below. None of these three are confirmed Xpeng figures — listed here as debunked, not as fact. Note: as of 2 Sep 2026 xpeng.com confirms only the €36,990 starting price; a secondary Dutch outlet (e-drivers.com) is now citing the same four-trim ladder in (2) as current NL pricing, which conflicts with its earlier debunked status — not corroborated elsewhere, so the debunked verdict stands pending confirmation from an official source. (Updated 2 Oct 2026: the official NL configurator now shows the RWD Standard Range at €34,990 — the first rung of ladder (2) — so the picture is less clear-cut, but it remains unconfirmed pending broader official pricing and the debunked verdict still stands for the other figures. Updated 8–9 Oct 2026: a fresh check reports the NL configurator now listing the full four-trim ladder — €34,990 / €37,990 / €40,990 / €45,990 — matching claim (2) exactly; if corroborated this would upgrade that ladder from debunked to official, but it remains a single-source report and the configurator is JS-rendered (not verifiable from raw HTML), so the verdict stands pending independent confirmation.)',
-      confidence: 'Debunked',
+        'As of the NL brochure dated 29 Sep 2026 (corroborated by the Brand Day price slide), the official NL retail ladder is €36,990 / €39,990 / €42,990 / €47,990, with fiscal values of €35,677 / €38,677 / €41,677 / €46,677 — so the AWD Performance is €42,990 / €41,677 fiscal. This settles the earlier dispute: circulating claim (a) — €42,990 incl. VAT / €41,677 fiscal for AWD Performance — holds; circulating claim (b) — the €34,990 / €37,990 / €40,990 / €45,990 ladder — used the wrong numbers and is superseded. (The 2 Sep €36,990 "from" figure was correct as the starting rung.) Claim (3), that only the Performance Ultra gets multi-chip NGP, remains wrong — the EU tiering is Bosch ADAS on lower trims and Turing on the Performance Ultra only (see Electronics).',
+      confidence: 'Reported, not yet delivered',
     },
     {
       title: 'European delivery timing and dealership count — conflicting reports',
@@ -691,6 +705,12 @@ export const research = {
         value: 'Max: 1 chip / 750 TOPS · Ultra SE: 2 chips / 1,500 TOPS · Ultra AWD: 3 chips / 2,250 TOPS',
         note:
           'Corrects an earlier "only Ultra gets multi-chip" simplification — compute scales with trim, not a simple base-vs-Ultra split. Ultra AWD (this car\'s configuration) is the 3-chip/2,250-TOPS tier: 2 chips (1,500 TOPS) dedicated to ADAS, 1 chip to the smart cabin — the cabin chip is the "third computer" referenced in the trim\'s marketing. This is also the spec fitted to the Munich VLA 2.0 test vehicle itself.',
+      },
+      {
+        label: 'EU ADAS compute tiering',
+        value: 'Bosch driver assistance on RWD SR/LR and AWD Performance; Turing only on the Performance Ultra',
+        note:
+          'The China ladder above does not carry over to Europe. Per the EU lineup page, lower EU trims use Bosch driver assistance, and the Turing chip with NGP/VLA 2.0 is Performance Ultra only — 3 chips / 2,250 TOPS, of which 1,500 go to ADAS. EU NGP/VLA 2.0 stays L2+ and is guided for Q1 2027.',
       },
       {
         label: 'ADAS software',
@@ -979,6 +999,8 @@ export const research = {
     { label: 'ElectricDrives.tv — XPeng L03 review, 7 Oct 2026', url: 'https://electricdrives.tv/xpeng-l03-review-electric-suv-coupe-punches-above-its-price/' },
     { label: 'AutoTech Plus — XPeng L03 expert rating, 8 Oct 2026', url: 'https://autotech-plus.com/xpeng-l03-2027-onwards-expert-rating/' },
     { label: 'Mobilsiden.dk (DK) — XPeng L03 review, 7 Oct 2026', url: 'https://mobilsiden.dk/nyheder/opkoblede-biler/test-af-elbiler/xpeng-l03/' },
+    { label: 'xpeng.com NL — official brochure / price ladder (29 Sep 2026)', url: 'https://www.xpeng.com/nl' },
+    { label: 'xpeng.guru — EU lineup page (Bosch vs Turing ADAS tiering, revised EU figures)', url: 'https://xpeng.guru/lineup/xpeng-l03/' },
   ] satisfies Source[],
 };
 
