@@ -105,6 +105,14 @@ export const research = {
 
   news: [
     {
+      date: '26 Oct 2026',
+      headline: 'Australia/NZ — XPeng grows dealer and service network ahead of L03',
+      summary:
+        "XPeng is expanding its Australian dealer and service footprint to 66 sites by end-December 2026, plus 7 in New Zealand, ahead of the L03 (and G9L) arriving there. The L03 is listed from A$41,900 / NZ$49,990 with first customer deliveries due before the end of 2026 (CarSauce, 26 Oct; The Driven, 27 Oct). Outside the EU/NL focus - no read-through for European pricing or timing - but clear evidence the L03 rollout extends well beyond China and Europe.",
+      source: 'The Driven / CarSauce',
+      url: 'https://thedriven.io/2026/10/27/xpeng-expands-dealer-and-service-network-across-australia-and-new-zealand-ahead-of-new-electric-models/',
+    },
+    {
       date: '21 Oct 2026',
       headline: 'Denmark — Google Maps/Play "not planned at present" for pre-L03 models',
       summary:
