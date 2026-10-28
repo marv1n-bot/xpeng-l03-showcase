@@ -783,6 +783,15 @@ export const research = {
       "The L03 is weeks old in most markets, so most published pieces are launch previews rather than extended road tests. A handful of outlets have done actual test drives or ride-alongs — real-world range testing hasn't been published yet.",
     items: [
       {
+        date: '27 Oct 2026',
+        outlet: 'Golem.de (DE)',
+        author: 'Dirk Kunde',
+        kind: 'Hands-on test drive',
+        summary:
+          "German first drive of the L03 Performance Ultra around the Basel tri-border region. Kunde highlights the head-up display projecting the rear camera when reversing — enough to park without a shoulder check. Downsides: faulty speed-sign recognition (held at 70 km/h in a town, refusing to exceed 50 km/h on the motorway) with Xpeng's product manager admitting it is still beta software, and the curve/roundabout slowdown options not actually executing. Praise for the 'Xiaopi' voice assistant, which understood every command first time. Notes 'Ultra' adds compute (three Turing chips, 750 TOPS each) rather than power; 0–100 km/h in 4.5 s; 216 kW peak charge from a 30% start (max 236 kW), 10–80% in ~20 min; up to 440 km range. NGP Level 2++ approval hoped for early 2027.",
+        url: 'https://www.golem.de/news/fahrbericht-xpeng-l03-rueckwaerts-nach-vorne-schauen-2610-214105.html',
+      },
+      {
         date: '18 Oct 2026',
         outlet: 'Stuff.tv',
         author: 'Rob Clymo',
