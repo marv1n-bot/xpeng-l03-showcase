@@ -105,6 +105,14 @@ export const research = {
 
   news: [
     {
+      date: '28 Oct 2026',
+      headline: 'Colombia launch — L03 in both BEV and PowerX range-extender form',
+      summary:
+        "Xpeng launched the L03 in Colombia on 28 Oct 2026, offering both the fully-electric version and the PowerX range-extender, each listed at COP 115 million. It is the first Latin American market entry tracked for the L03 and adds another country to the rollout map alongside Thailand, the Philippines, Pakistan, Australia and New Zealand, but it carries no read-through for European or Dutch pricing and timing — single-source, regional reporting.",
+      source: 'ZhongAuto',
+      url: 'https://zhongauto.com/news/xpeng-l03-launches-in-colombia-with-ev-and-range-extender-options',
+    },
+    {
       date: '26 Oct 2026',
       headline: 'Australia/NZ — XPeng grows dealer and service network ahead of L03',
       summary:
