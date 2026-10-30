@@ -105,6 +105,14 @@ export const research = {
 
   news: [
     {
+      date: '29 Oct 2026',
+      headline: 'Bulgaria launch — L03 debuts at XPENG’s first Sofia showroom, from €36,990',
+      summary:
+        'XPENG launched the L03 in Bulgaria on 29 Oct 2026 at its first Sofia showroom — its fifth model in the market alongside the G6, G9 and P7+. BEV ladder: RWD Standard Range Plus €36,990, Long Range Plus €39,990, Long Range Ultra €44,990, AWD Ultra €48,490; PowerX (REEV) Plus €39,490 / Ultra €42,990. NGP on VLA 2.0 is planned for Q1 2027, consistent with the wider European timeline. A new EU market with its own price ladder; single-source regional reporting, and no read-through for NL pricing or timing.',
+      source: 'auto.dir.bg / fakti.bg (BG)',
+      url: 'https://auto.dir.bg/novini/elektricheski-suv-coupe-debyutira-v-balgariya-na-tseni-ot-36-990-evro',
+    },
+    {
       date: '28 Oct 2026',
       headline: 'Colombia launch — L03 in both BEV and PowerX range-extender form',
       summary:
