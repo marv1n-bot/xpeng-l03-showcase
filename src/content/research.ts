@@ -55,7 +55,7 @@ export interface ReviewItem {
 }
 
 export const research = {
-  updated: 'October 2026',
+  updated: 'November 2026',
   heroImage: {
     src: '/images/xpeng-l03-research-hero-street.jpg',
     alt: 'Xpeng L03 low-angle front three-quarter view on a sunny street, purple colorway',
@@ -104,6 +104,78 @@ export const research = {
   },
 
   news: [
+    {
+      date: '1 Nov 2026',
+      headline: 'October deliveries hit a record 50,237 — XPeng\'s first month above 50,000',
+      summary:
+        "XPeng delivered 50,237 vehicles in October 2026, its highest monthly total ever and the first month above 50,000 — up 21.8% on September and 19.6% on October 2025, per CnEVPost's arithmetic on the official release. Overseas deliveries reached a record 13,326 (+166% year-on-year). The release gives no L03-specific figure; at the L05 launch on 29 October He Xiaopeng forecast more than 20,000 L03 deliveries in October globally and separately more than 15,000 in China alone. The CPCA per-model split follows in mid-November.",
+      source: 'XPeng Inc. / CnEVPost',
+      url: 'https://cnevpost.com/2026/11/01/xpeng-deliveries-oct-2026/',
+    },
+    {
+      date: '31 Oct 2026',
+      headline: 'First Dutch registrations — six L03 on NL plates',
+      summary:
+        'Kentekenradar counted six L03s on Dutch plates by 31 October 2026, only two of them first registrations in 2026, with catalogue prices of €48,617–€48,867. That profile points to press or demonstrator cars ahead of customer deliveries, but the RDW-derived register confirms the L03 now exists in the Dutch fleet rather than only on the configurator. First independent read on how the car is landing in NL.',
+      source: 'Kentekenradar (RDW)',
+      url: 'https://www.kentekenradar.nl/auto/xpeng/l03/',
+    },
+    {
+      date: '30 Oct 2026',
+      headline: 'L05 European premiere set for the Brussels Motor Show, 8–17 Jan 2027',
+      summary:
+        "XPeng will present the European L05 at the Brussels Motor Show from 8 to 17 January 2027, where it plans to give specifications, powertrains, driver-assistance features, prices and the start of sales, XPeng Germany and XPeng Denmark said on 30 October. The five-seat family SUV, sold in China as the MONA L05 from RMB139,800, went on sale there on 29 October and sits above the L03. A read-through for the L03's sibling and XPeng's 2027 European line-up, not a change to L03 pricing or timing.",
+      source: 'XPulse / xpeng.guru / Handelsblatt (DE)',
+      url: 'https://xpev.net/global/2026-10-30-l05-europe-brussels-premiere/',
+    },
+    {
+      date: '30 Oct 2026',
+      headline: 'Robotaxi rollout to Europe and Asia targeted for 2027',
+      summary:
+        "XPeng plans to bring its Robotaxi business to European and Asian markets in 2027, Economic Digest reported on 30 October, citing Alex Tang, head of XPeng's International Development and Service Center, speaking in Hong Kong. It builds on Brian Gu's 9 October statement to CNA that XPeng hoped to begin pilot testing in selected overseas cities in 2027, without naming them. Context for the same VLA 2.0 stack the L03 uses; no L03-specific change.",
+      source: 'XPulse (Economic Digest)',
+      url: 'https://xpev.net/global/2026-10-30-robotaxi-europe-asia-plan/',
+    },
+    {
+      date: '29 Oct 2026',
+      headline: 'EU driver-assist approval: Germany\'s KBA route, under UN R171 — nothing filed with Flanders',
+      summary:
+        "Answering the Flemish Parliament on 29 October, mobility minister Annick De Ridder said XPeng appears to have chosen certification through Germany's Kraftfahrt-Bundesamt, assumed to be under UN Regulation No. 171 (DCAS) — an application may already be lodged there. She confirmed no official application has reached Flanders' Homologation cell, and that no further contact has followed XPeng's pre-summer briefing under the CCAM Proving Region project. The clearest official signal yet on how XPeng plans to get NGP/VLA 2.0 approved in Europe; approval remains a target, not granted status.",
+      source: 'Vlaams Parlement (BE)',
+      url: 'https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2083425/verslag/2087696',
+    },
+    {
+      date: '28 Oct 2026',
+      headline: 'L03 demand still outruns supply — 16–21 week wait for the BEV',
+      summary:
+        "Three months after the 16 July launch, daily new L03 orders still exceed daily deliveries, XPeng Group vice-president Yu Tao wrote on 28 October. The Chinese order page quoted 16–21 weeks for a battery-electric L03 through the second half of October (11–16 weeks for the range-extender), essentially unchanged all month — so a car locked at the end of October would be due in February or March 2027. Chip and production bottlenecks were the original cause; output has since moved to two shifts. Explains why the L03 is build-limited rather than demand-limited going into Q4.",
+      source: 'XPulse (Yu Tao, Weibo)',
+      url: 'https://xpev.net/china/2026-10-28-cn-l03-orders-outpace-deliveries/',
+    },
+    {
+      date: '25 Oct 2026',
+      headline: 'VLA 2.0 European approval targeted for H1 2027, under UN R171',
+      summary:
+        "XPeng is aiming for European approval of VLA 2.0 in the first half of 2027, sought under UN Regulation 171 on Driver Control Assistance Systems; the L03 Ultra lists NGP with VLA 2.0 as planned for Q1 2027, but a listed date is not an approval. XPeng says it has run local acceptance testing in Germany and plans further model training in the Netherlands, France and Australia. The 50.44% share of kilometres driven by VLA-equipped cars in China is XPeng's own unrepeated figure. Sets the timing behind the L03's headline AI feature.",
+      source: 'xpeng.guru',
+      url: 'https://xpeng.guru/article/vla/',
+    },
+    {
+      date: '24 Oct 2026',
+      headline: 'Dutch first-ride piece maps what the L03 offers NL buyers',
+      summary:
+        "MijnElektrischeAuto.nl ran a Dutch-language first-ride piece on 24 October covering the four trims, the 367-litre boot (89-litre frunk on RWD, 44 on AWD), LFP batteries and the 10–80% charge in about 20 minutes. It recommends the Long Range for Dutch buyers and flags the dealer/service network as the thing to check before ordering. A useful NL-market read rather than a new data point; it sources its specs from Electrive's 22 October drive.",
+      source: 'MijnElektrischeAuto.nl (NL)',
+      url: 'https://mijnelektrischeauto.nl/xpeng-l03-eerste-rit-uitvoeringen-bereik-nederland/',
+    },
+    {
+      date: '20 Oct 2026',
+      headline: 'UK: L03 to appear at NEC Birmingham on 11 November, still due 2027',
+      summary:
+        "XPeng will display the L03 alongside the G6 and X9 at Automotive Management Live at Birmingham's NEC on 11 November 2026, AM-online reported on 20 October — a dealer-facing trade show, with the car still described as due to reach the UK in 2027. That reconciles the separate coverage that read the November date as a UK showing: it is an exhibition, not a market launch. UK price and spec remain unconfirmed; deliveries 2027.",
+      source: 'AM-online (UK)',
+      url: 'https://www.am-online.com/news/xpeng-to-showcase-three-models-at-automotive-management-live',
+    },
     {
       date: '29 Oct 2026',
       headline: 'Bulgaria launch — L03 debuts at XPENG’s first Sofia showroom, from €36,990',
@@ -799,6 +871,24 @@ export const research = {
       "The L03 is weeks old in most markets, so most published pieces are launch previews rather than extended road tests. A handful of outlets have done actual test drives or ride-alongs — real-world range testing hasn't been published yet.",
     items: [
       {
+        date: '29 Oct 2026',
+        outlet: 'Handelsblatt (DE)',
+        author: 'Rudolf Huber',
+        kind: 'Hands-on test drive',
+        summary:
+          "German piece asking what the €35,600 L03 actually offers, from the Basel tri-border drive. Only the AWD Performance Ultra (285 kW/388 PS, 71.2 kWh, 440 km WLTP) was available, so the base car's road behaviour went untested. Frames the L03 as a direct challenge to the Model Y, BYD Sealion 7, Skoda Elroq, Renault Scénic and VW ID. Tiguan on price and standard equipment.",
+        url: 'https://www.handelsblatt.com/mobilitaet/elektromobilitaet/xpeng-l03-was-das-mittelklasse-suv-fuer-35.600-euro-bietet/100265862.html',
+      },
+      {
+        date: '29 Oct 2026',
+        outlet: 'evmagazine.eu',
+        author: 'Miriam',
+        kind: 'Hands-on test drive',
+        summary:
+          "Charging-focused first drive built on Electrive's two-day Basel run. The useful arithmetic: both packs sit at the same ~3.3C and both do 10–80% in under 20 minutes, but the headline peak is not the useful number — the 71.2 kWh pack averages 149 kW across that window (49.8 kWh) and the 58.3 kWh pack 122 kW (40.8 kWh). 400 V, 11 kW AC, V2L standard. Notes no independent consumption or charging test has been published yet.",
+        url: 'https://www.evmagazine.eu/xpeng-l03-first-drive-236-kw-dc-charging-eur35600',
+      },
+      {
         date: '27 Oct 2026',
         outlet: 'Golem.de (DE)',
         author: 'Dirk Kunde',
@@ -806,6 +896,15 @@ export const research = {
         summary:
           "German first drive of the L03 Performance Ultra around the Basel tri-border region. Kunde highlights the head-up display projecting the rear camera when reversing — enough to park without a shoulder check. Downsides: faulty speed-sign recognition (held at 70 km/h in a town, refusing to exceed 50 km/h on the motorway) with Xpeng's product manager admitting it is still beta software, and the curve/roundabout slowdown options not actually executing. Praise for the 'Xiaopi' voice assistant, which understood every command first time. Notes 'Ultra' adds compute (three Turing chips, 750 TOPS each) rather than power; 0–100 km/h in 4.5 s; 216 kW peak charge from a 30% start (max 236 kW), 10–80% in ~20 min; up to 440 km range. NGP Level 2++ approval hoped for early 2027.",
         url: 'https://www.golem.de/news/fahrbericht-xpeng-l03-rueckwaerts-nach-vorne-schauen-2610-214105.html',
+      },
+      {
+        date: '22 Oct 2026',
+        outlet: 'Electrive',
+        author: 'Robin Engelhardt',
+        kind: 'Hands-on test drive',
+        summary:
+          "\"Finally a Chinese EV that doesn't beep\" — two days through the Black Forest, Alsace and Swiss city traffic around Basel, before first customer deliveries. Verdict: the L03 handles motorways, country roads and cities well; high-speed body control could be firmer and it is noisier than German rivals, but never unstable. The Ultra's equipment exceeds the class and the options list is short (tow hitch €990, non-white paint €950, Black Edition €1,200). Confirms the full trim/power/battery/charging table, and is the source the charging analyses build on.",
+        url: 'https://www.electrive.com/2026/10/22/first-drive-in-the-xpeng-l03-finally-a-chinese-ev-that-doesnt-beep/',
       },
       {
         date: '18 Oct 2026',
