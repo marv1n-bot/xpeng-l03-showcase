@@ -105,6 +105,14 @@ export const research = {
 
   news: [
     {
+      date: '2 Nov 2026',
+      headline: 'Official: L03 clears 20,000 October deliveries — about 40% of XPeng\'s record month',
+      summary:
+        "XPeng's official October figures put L03 deliveries above 20,000, roughly 40% of the record 50,237 brand total — the third consecutive monthly increase, and the L03-specific number the 1 November release left out, now published rather than forecast. Both figures are stated as minimums ('more than'), so the exact split awaits the CPCA per-model data in mid-November. It confirms He Xiaopeng's 29 October forecast of more than 20,000 rather than replacing it, and is firm evidence the L03, not the older G6/G9 line, is carrying the brand's growth.",
+      source: 'eletric-vehicles.com / Autohome (XPeng Weibo)',
+      url: 'https://eletric-vehicles.com/xpeng/xpengs-l03-delivers-over-20000-units-in-october-40-of-brand-sales/',
+    },
+    {
       date: '1 Nov 2026',
       headline: 'October deliveries hit a record 50,237 — XPeng\'s first month above 50,000',
       summary:
