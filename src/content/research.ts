@@ -105,6 +105,14 @@ export const research = {
 
   news: [
     {
+      date: '5 Nov 2026',
+      headline: 'Italy — official configurator lists five versions; PowerX deliveries reported first',
+      summary:
+        "Xpeng Italia's own site now lists the L03 in five versions — four BEV (RWD Standard Range, RWD Long Range, RWD Long Range Ultra, AWD Performance Ultra) plus one PowerX REEV, the Long Range — at \u20ac34,990 / \u20ac37,990 / \u20ac42,990 / \u20ac46,990, with the PowerX at \u20ac37,990. On 5 Nov motor1.it reported that PowerX deliveries are expected Nov\u2013Dec 2026, ahead of the BEVs, and that the REEV reuses the 37.2 kWh LFP pack, 215 km EV-only, ~1,000 km combined, 178 kW (242 hp) rear motor and 1.5 turbo petrol generator. PRICING IS CONTESTED: motor1 quotes \u20ac38,970 and \u20ac43,970 for two PowerX versions (contradicting the official site's single \u20ac37,990 PowerX and its own stated 'five versions'), and Quattroruote's 3 Aug ladder (from \u20ac35,970, PowerX \u20ac38,970) differs again from the official \u20ac34,990 start. Treat the exact Italian ladder as unresolved; the existence of the PowerX-first delivery order is the firm new element. Autotorino (2 Nov) separately says REEV by end-2026 and first BEV deliveries spring 2027.",
+      source: 'xpengitalia.it / motor1.it (IT) / Quattroruote',
+      url: 'https://it.motor1.com/news/814398/xpeng-l03-ibrido-2026-prezzi/',
+    },
+    {
       date: '2 Nov 2026',
       headline: 'Official: L03 clears 20,000 October deliveries — about 40% of XPeng\'s record month',
       summary:
