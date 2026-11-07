@@ -113,6 +113,14 @@ export const research = {
       url: 'https://it.motor1.com/news/814398/xpeng-l03-ibrido-2026-prezzi/',
     },
     {
+      date: '4 Nov 2026',
+      headline: 'Dutch registrations reach six, five of them first registrations since 30 October',
+      summary:
+        'EVStats (RDW data to 6 Nov 2026) and Kentekenradar now both count six L03s on Dutch plates: five first registrations in 2026 — two on 30 October, two on 3 November and one on 4 November — plus one earlier plate, catalogue prices €47,667–€48,867, none imported. EVStats ranks the model #296 all-time and #124 this month of 673 NL EV models. Five registrations in the last seven days points to press, demonstrator and early dealer cars rather than retail deliveries, but the RDW register confirms the L03 is now landing on Dutch plates at a steady pace. Supersedes the earlier 31 October count of six with only two 2026 first registrations.',
+      source: 'EVStats.nl / Kentekenradar (RDW)',
+      url: 'https://evstats.nl/brands/xpeng/models/l03',
+    },
+    {
       date: '2 Nov 2026',
       headline: 'Official: L03 clears 20,000 October deliveries — about 40% of XPeng\'s record month',
       summary:
@@ -127,14 +135,6 @@ export const research = {
         "XPeng delivered 50,237 vehicles in October 2026, its highest monthly total ever and the first month above 50,000 — up 21.8% on September and 19.6% on October 2025, per CnEVPost's arithmetic on the official release. Overseas deliveries reached a record 13,326 (+166% year-on-year). The release gives no L03-specific figure; at the L05 launch on 29 October He Xiaopeng forecast more than 20,000 L03 deliveries in October globally and separately more than 15,000 in China alone. The CPCA per-model split follows in mid-November.",
       source: 'XPeng Inc. / CnEVPost',
       url: 'https://cnevpost.com/2026/11/01/xpeng-deliveries-oct-2026/',
-    },
-    {
-      date: '31 Oct 2026',
-      headline: 'First Dutch registrations — six L03 on NL plates',
-      summary:
-        'Kentekenradar counted six L03s on Dutch plates by 31 October 2026, only two of them first registrations in 2026, with catalogue prices of €48,617–€48,867. That profile points to press or demonstrator cars ahead of customer deliveries, but the RDW-derived register confirms the L03 now exists in the Dutch fleet rather than only on the configurator. First independent read on how the car is landing in NL.',
-      source: 'Kentekenradar (RDW)',
-      url: 'https://www.kentekenradar.nl/auto/xpeng/l03/',
     },
     {
       date: '30 Oct 2026',
