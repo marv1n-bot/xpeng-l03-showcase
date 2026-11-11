@@ -105,6 +105,46 @@ export const research = {
 
   news: [
     {
+      date: '11 Nov 2026',
+      headline: 'NL in-window: XPeng at Fleet Expo, Jaarbeurs Utrecht, 11-12 Nov - L03 on the stand',
+      summary:
+        "XPeng Benelux is exhibiting the L03 (alongside the G9L) at Fleet Expo in Utrecht's Jaarbeurs on 11-12 November 2026, per its LinkedIn announcement relayed by xpev.net. A fleet-channel appearance in the home market rather than a retail or delivery milestone - no new NL pricing or delivery-start news attached.",
+      source: 'XPeng Benelux (LinkedIn) / xpev.net',
+      url: 'https://xpev.net/upcoming/',
+    },
+    {
+      date: '11 Nov 2026',
+      headline: 'China retail data: 16,563 domestic L03 plus 4,074 exports in October',
+      summary:
+        "XPulse's 11 November retail read puts October at 16,563 L03 in China plus 4,074 exports - 20,637 in total, which reconciles with XPeng's own 'more than 20,000' global October L03 figure (the official line counted global volume, not domestic). It also reports China wait times easing to 14-19 weeks for the BEV and 10-15 for the REEV, down from the 16-21 / 11-16 weeks quoted in late October: a backlog-cooling signal after the double-shift ramp.",
+      source: 'XPulse (CN retail data)',
+      url: 'https://xpev.net/china/',
+    },
+    {
+      date: '11 Nov 2026',
+      headline: 'UK: reported 12 Nov launch event for L03 and G9L - deliveries still 2027',
+      summary:
+        "Reports relayed via xpev.net and XPeng UK social (6-7 Nov) point to a UK launch event on 12 November for the L03 and G9L - XPeng's first UK push since taking direct control from International Motors on 1 September. Single-source-ish (Instagram plus a Chinese echo), and possibly the same UK/Birmingham appearance already tracked for 11 November; UK price, spec and deliveries remain unconfirmed, with customer cars due 2027. Treat the event date as provisional until a primary XPeng UK source confirms it.",
+      source: 'XPeng UK (IG) / xpev.net',
+      url: 'https://xpev.net/global/united-kingdom/',
+    },
+    {
+      date: '9 Nov 2026',
+      headline: 'Liu Xianming: ~50% of China mileage on VLA; EU approval hoped Q1-Q2 2027',
+      summary:
+        "In a 9 November podcast, XPeng's head of general intelligence Dr Xianming Liu put the share of China mileage driven by VLA-equipped cars at 50.4%, hoped for European VLA 2.0 approval around Q1-Q2 2027, and suggested the robotaxi beta is 'a couple of quarters' out. Transcript via machine transcription (ASR), so quote only loosely; the EU timing is a hope, not an approval, and is slightly later than the H1 2027 target already tracked.",
+      source: 'Dr. Xianming Liu podcast (ASR transcript)',
+      url: 'https://xpev.net/',
+    },
+    {
+      date: '5 Nov 2026',
+      headline: 'Spain: PowerX first, BEV and Ultra into 2027 - Graz capacity cited',
+      summary:
+        "Spanish coverage (testcoches / russpain, 22 Oct-5 Nov) adds detail to the Spanish order book: the L03 PowerX Long Range only, from EUR 37,500, arrives first with deliveries from December 2026, while the fully-electric and Ultra versions slip to 2027. The stated reason is Magna Steyr's Graz capacity, so L03 units continue to ship from Guangzhou. Explains the EU supply split rather than adding a new price - Spain's PowerX-first timing was already covered in the 15 Oct entry.",
+      source: 'testcoches / russpain (ES)',
+      url: 'https://russpain.com/news/xpeng-opens-spain-orders-for-l03-range-extender-suv-108118/',
+    },
+    {
       date: '5 Nov 2026',
       headline: 'Italy — official configurator lists five versions; PowerX deliveries reported first',
       summary:
@@ -759,6 +799,12 @@ export const research = {
   },
 
   rumors: [
+    {
+      title: 'Ultra trim chip count: two Turing chips vs three',
+      detail:
+        "A Chinese trim breakdown (11 Nov) describes the Ultra SE as two Turing chips (~1,500 TOPS) running full VLA 2.0 from the factory, and the Max as a single chip (~750 TOPS) getting distilled VLA by OTA, without destination-free roaming. That sits against the 3-chip / 2,250 TOPS Ultra figure tracked from Computer Weekly (16 Oct) and the Philippines listing. Unresolved: could be a market or model-year difference (Ultra vs Ultra SE), so the per-trim chip count should not be stated as settled.",
+      confidence: 'Unresolved',
+    },
     {
       title: 'UK launch targeted for 2027',
       detail:
