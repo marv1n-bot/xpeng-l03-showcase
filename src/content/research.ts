@@ -105,6 +105,54 @@ export const research = {
 
   news: [
     {
+      date: '12 Nov 2026',
+      headline: 'Singapore launch — L03 on sale, 500+ sold since Car Expo debut',
+      summary:
+        "XPeng launched the L03 in Singapore on 11-12 November, reporting more than 500 units taken in the three weeks since its Car Expo 2026 debut. The RWD Plus Long Range is priced from S$202,999 with a Cat-A-friendly 99 kW / 280 Nm detune (market-specific — NL/EU cars stay at 180 kW), a 71.2 kWh LFP pack, 520 km WLTP, 10-80% in about 20 minutes, a 539 L boot and 102 L frunk. An AWD Ultra with the Turing chip (69 L frunk) is slated for 'later this year', price to be announced. A new right-hand-drive market for the L03 — no read-through for Dutch pricing or timing.",
+      source: 'Motorist SG / Alvinology / Tech Edition',
+      url: 'https://xpev.net/latest/',
+    },
+    {
+      date: '11 Nov 2026',
+      headline: 'New Zealand — first physical L03s reach dealers',
+      summary:
+        "The first physical L03s have arrived in New Zealand, seen in a Christchurch dealer yard on 10-11 November — the first physical cars in Australia or New Zealand. NZ pricing stands at NZ$49,990 (RWD Standard Range) / NZ$54,990 (Long Range) / NZ$64,990 (AWD Performance Ultra), with the PowerX range-extender at NZ$49,990. Updates the 23 Sep launch entry, which had first arrivals pencilled in for November pending ADR approval.",
+      source: 'Auto Trader NZ',
+      url: 'https://xpev.net/latest/',
+    },
+    {
+      date: '11 Nov 2026',
+      headline: 'China — MONA L03 line now building 1,200 cars a day',
+      summary:
+        "Jiang Wen, general manager of the MONA portfolio, said on 11 November that the L03 line is running at 1,200 cars per day — the concrete output figure behind the earlier double-shift ramp and the easing Chinese wait times. China production context; no EU/NL read-through.",
+      source: 'xpev.net (Jiang Wen)',
+      url: 'https://xpev.net/china/2026-11-11-cn-l03-1200-daily-output/',
+    },
+    {
+      date: '11 Nov 2026',
+      headline: 'Philippines — L03 BEV and REEV at Auto Focus test-drive festival, 11-15 Nov',
+      summary:
+        "XPeng is offering test drives of the X9, the L03 BEV and the L03 REEV at the Auto Focus Pre-Christmas Test Drive Festival at SM Mall of Asia, Manila, 11-15 November — a consumer-facing drive event now that the L03 has been on sale there since 25 September. No new pricing or spec.",
+      source: 'AutoIndustriya',
+      url: 'https://xpev.net/latest/',
+    },
+    {
+      date: '11 Nov 2026',
+      headline: 'Thailand — distributor targets 2,000+ Q4 L03 deliveries; G9L launched',
+      summary:
+        "MGC-ASIA, XPeng's Thai distributor, expects more than 2,000 L03 deliveries in Q4 2026. Separately the G9L launched in Thailand on 11 November at THB 2,399,000 (X Mobility), and Indonesia also received the G9L and the X9 AWD the same day. Distributor guidance for an existing market — no read-through for Europe.",
+      source: 'xpev.net / Autolife Thailand / detikOto',
+      url: 'https://xpev.net/latest/',
+    },
+    {
+      date: '9 Nov 2026',
+      headline: 'He Xiaopeng: aims to be first Chinese brand with European assisted driving; H1 2027 target',
+      summary:
+        "He Xiaopeng said on 9 November that XPeng aims to be the first Chinese brand to launch assisted driving in Europe, targeting regulatory approval in H1 2027 and claiming German-road adaptation needs 'only limited localised training data'. Vice-president Yu Tao echoed the near-zero extra-data line, while development chief Liu Xianming conceded not every European scenario is solved. All are manufacturer claims; no regulator has commented, and the German KBA route remains assumed, not a confirmed filing. Reaffirms the H1 2027 target already tracked, adding only the 'first Chinese brand' framing.",
+      source: 'hexun / Ifeng / timesauto / DE coverage',
+      url: 'https://xpev.net/latest/',
+    },
+    {
       date: '11 Nov 2026',
       headline: 'NL in-window: XPeng at Fleet Expo, Jaarbeurs Utrecht, 11-12 Nov - L03 on the stand',
       summary:
@@ -121,10 +169,10 @@ export const research = {
       url: 'https://xpev.net/china/',
     },
     {
-      date: '11 Nov 2026',
-      headline: 'UK: reported 12 Nov launch event for L03 and G9L - deliveries still 2027',
+      date: '12 Nov 2026',
+      headline: 'UK — L03 and G9L launch event held today (12 Nov); deliveries 2027, price still unconfirmed',
       summary:
-        "Reports relayed via xpev.net and XPeng UK social (6-7 Nov) point to a UK launch event on 12 November for the L03 and G9L - XPeng's first UK push since taking direct control from International Motors on 1 September. Single-source-ish (Instagram plus a Chinese echo), and possibly the same UK/Birmingham appearance already tracked for 11 November; UK price, spec and deliveries remain unconfirmed, with customer cars due 2027. Treat the event date as provisional until a primary XPeng UK source confirms it.",
+        "The UK event for the L03 and G9L is reported as held today, 12 November — XPeng's first UK push since taking direct control from International Motors on 1 September. UK L03 deliveries remain 2027 and no official price is published; the £33k-£40k trade figures circulating are analyst guesses, not XPeng pricing. Supersedes the provisional 11 Nov entry, which had treated the November date as possibly the NEC Birmingham trade show on 11 Nov; still not confirmed by a primary XPeng UK release.",
       source: 'XPeng UK (IG) / xpev.net',
       url: 'https://xpev.net/global/united-kingdom/',
     },
@@ -156,7 +204,7 @@ export const research = {
       date: '4 Nov 2026',
       headline: 'Dutch registrations reach six, five of them first registrations since 30 October',
       summary:
-        'EVStats (RDW data to 6 Nov 2026) and Kentekenradar now both count six L03s on Dutch plates: five first registrations in 2026 — two on 30 October, two on 3 November and one on 4 November — plus one earlier plate, catalogue prices €47,667–€48,867, none imported. EVStats ranks the model #296 all-time and #124 this month of 673 NL EV models. Five registrations in the last seven days points to press, demonstrator and early dealer cars rather than retail deliveries, but the RDW register confirms the L03 is now landing on Dutch plates at a steady pace. Supersedes the earlier 31 October count of six with only two 2026 first registrations.',
+        'EVStats (RDW data to 6 Nov 2026) and Kentekenradar now both count six L03s on Dutch plates: five first registrations in 2026 — two on 30 October, two on 3 November and one on 4 November — plus one earlier plate, catalogue prices €47,667–€48,867, none imported. EVStats ranks the model #296 all-time and #124 this month of 673 NL EV models. Five registrations in the last seven days points to press, demonstrator and early dealer cars rather than retail deliveries, but the RDW register confirms the L03 is now landing on Dutch plates at a steady pace. Supersedes the earlier 31 October count of six with only two 2026 first registrations. Refreshed 11 Nov: still six, latest registration 09/11/2026, four this month and two in the last seven days; Kentekenradar also lists NDV-50-G with no date. Colour split 3 black / 2 purple / 1 white.',
       source: 'EVStats.nl / Kentekenradar (RDW)',
       url: 'https://evstats.nl/brands/xpeng/models/l03',
     },
