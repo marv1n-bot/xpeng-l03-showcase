@@ -106,6 +106,14 @@ export const research = {
   news: [
     {
       date: '12 Nov 2026',
+      headline: 'Czechia — L03 and G9L debut at e-Salon Prague; L03 orders open, deliveries mid-November',
+      summary:
+        "XPeng debuted the L03 and G9L at e-Salon in Prague and opened L03 orders in Czechia, with local customer deliveries due mid-November 2026. XPeng representative Petr Lechtý confirmed NGP on VLA 2.0 is set to reach Europe in Q1 2027. Reported by CarNewsChina (12 Nov) and recut by ANTARA (14 Nov) — a new EU market for the L03, with no read-through for Dutch pricing or timing.",
+      source: 'CarNewsChina / ANTARA',
+      url: 'https://carnewschina.com/',
+    },
+    {
+      date: '12 Nov 2026',
       headline: 'Singapore launch — L03 on sale, 500+ sold since Car Expo debut',
       summary:
         "XPeng launched the L03 in Singapore on 11-12 November, reporting more than 500 units taken in the three weeks since its Car Expo 2026 debut. The RWD Plus Long Range is priced from S$202,999 with a Cat-A-friendly 99 kW / 280 Nm detune (market-specific — NL/EU cars stay at 180 kW), a 71.2 kWh LFP pack, 520 km WLTP, 10-80% in about 20 minutes, a 539 L boot and 102 L frunk. An AWD Ultra with the Turing chip (69 L frunk) is slated for 'later this year', price to be announced. A new right-hand-drive market for the L03 — no read-through for Dutch pricing or timing.",
@@ -169,11 +177,11 @@ export const research = {
       url: 'https://xpev.net/china/',
     },
     {
-      date: '12 Nov 2026',
-      headline: 'UK — L03 and G9L launch event held today (12 Nov); deliveries 2027, price still unconfirmed',
+      date: '13 Nov 2026',
+      headline: 'UK — full L03 price ladder published: from £34,990 (PowerX) / £35,990 (EV Long Range)',
       summary:
-        "The UK event for the L03 and G9L is reported as held today, 12 November — XPeng's first UK push since taking direct control from International Motors on 1 September. UK L03 deliveries remain 2027 and no official price is published; the £33k-£40k trade figures circulating are analyst guesses, not XPeng pricing. Supersedes the provisional 11 Nov entry, which had treated the November date as possibly the NEC Birmingham trade show on 11 Nov; still not confirmed by a primary XPeng UK release.",
-      source: 'XPeng UK (IG) / xpev.net',
+        "UK pricing is now published, superseding the 12 Nov entry's 'price still unconfirmed' note — the £33k–£40k trade figures it flagged as analyst guesses were in the right range but not the official ladder. Official figures: Long Range £35,990, AWD £39,990, Ultra £40,990, with the PowerX range-extender at £34,990. Battery/range splits are 58.2 kWh / 276 mi and 71.1 kWh / 323 mi, with DC charging at 193 kW and 236 kW respectively. Reported by AM-online and Fleet News (13 Nov) from the UK launch event, where deliveries were confirmed for 2027.",
+      source: 'AM-online (UK) / Fleet News (UK)',
       url: 'https://xpev.net/global/united-kingdom/',
     },
     {
@@ -204,7 +212,7 @@ export const research = {
       date: '4 Nov 2026',
       headline: 'Dutch registrations reach six, five of them first registrations since 30 October',
       summary:
-        'EVStats (RDW data to 6 Nov 2026) and Kentekenradar now both count six L03s on Dutch plates: five first registrations in 2026 — two on 30 October, two on 3 November and one on 4 November — plus one earlier plate, catalogue prices €47,667–€48,867, none imported. EVStats ranks the model #296 all-time and #124 this month of 673 NL EV models. Five registrations in the last seven days points to press, demonstrator and early dealer cars rather than retail deliveries, but the RDW register confirms the L03 is now landing on Dutch plates at a steady pace. Supersedes the earlier 31 October count of six with only two 2026 first registrations. Refreshed 11 Nov: still six, latest registration 09/11/2026, four this month and two in the last seven days; Kentekenradar also lists NDV-50-G with no date. Colour split 3 black / 2 purple / 1 white.',
+        'EVStats (RDW data to 6 Nov 2026) and Kentekenradar now both count six L03s on Dutch plates: five first registrations in 2026 — two on 30 October, two on 3 November and one on 4 November — plus one earlier plate, catalogue prices €47,667–€48,867, none imported. EVStats ranks the model #296 all-time and #124 this month of 673 NL EV models. Five registrations in the last seven days points to press, demonstrator and early dealer cars rather than retail deliveries, but the RDW register confirms the L03 is now landing on Dutch plates at a steady pace. Supersedes the earlier 31 October count of six with only two 2026 first registrations. Refreshed 14 Nov: still six, latest registration 09/11/2026, unchanged; Kentekenradar also lists NDV-50-G with no date. Colour split 3 black / 2 purple / 1 white.',
       source: 'EVStats.nl / Kentekenradar (RDW)',
       url: 'https://evstats.nl/brands/xpeng/models/l03',
     },
@@ -847,6 +855,12 @@ export const research = {
   },
 
   rumors: [
+    {
+      title: 'Malaysia — L03 and L05 spotted camo testing; possible CKD',
+      detail:
+        "Paultan.org (12 Nov) reports an L03 and an L05 seen in camouflage testing together in Malaysia, with speculation about possible local CKD assembly. Speculative only: no confirmation from XPeng on a Malaysian launch, assembly plans or timing.",
+      confidence: 'Speculative',
+    },
     {
       title: 'Ultra trim chip count: two Turing chips vs three',
       detail:
