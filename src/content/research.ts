@@ -105,6 +105,22 @@ export const research = {
 
   news: [
     {
+      date: '13 Nov 2026',
+      headline: 'Brian Gu: UK government talks, open to a local factory, "two or three years" to the premium UK goal',
+      summary:
+        "XPeng's vice-chairman and president Brian Gu told The Independent (13 Nov) that the company has held talks with the UK government and is open to building cars in the UK or Europe — \"we invest where customers need it\" — while putting a \"two or three years\" timescale on its goal of becoming the UK's No.1 premium EV brand. On the former UK distributor he said, \"I don't think they were doing enough.\" Intent and positioning rather than a commitment: no factory location, timeline or investment figure was given, and UK L03 deliveries remain an import proposition guided for 2027.",
+      source: 'The Independent (via xpev.net)',
+      url: 'https://xpev.net/global/2026-11-13-gb-gu-government-talks/',
+    },
+    {
+      date: '13 Nov 2026',
+      headline: 'Context — G9L lands in NL; Germany and Israel each top 1,000 October registrations',
+      summary:
+        "EVStats' launch watch shows the G9L — the L03's larger stablemate — newly registering in the Netherlands from 10 November, 17 cars in its first week. Separately, XPulse reports Germany and Israel each passed 1,000 XPeng registrations in October, the first month two markets did so at once. Brand- and sibling-level rollout context rather than an L03 datapoint, logged because the G9L shares the L03's showroom and European ramp.",
+      source: 'EVStats.nl / XPulse (via xpev.net)',
+      url: 'https://evstats.nl/brands/xpeng',
+    },
+    {
       date: '12 Nov 2026',
       headline: 'Czechia — L03 and G9L debut at e-Salon Prague; L03 orders open, deliveries mid-November',
       summary:
@@ -180,7 +196,7 @@ export const research = {
       date: '13 Nov 2026',
       headline: 'UK — full L03 price ladder published: from £34,990 (PowerX) / £35,990 (EV Long Range)',
       summary:
-        "UK pricing is now published, superseding the 12 Nov entry's 'price still unconfirmed' note — the £33k–£40k trade figures it flagged as analyst guesses were in the right range but not the official ladder. Official figures: Long Range £35,990, AWD £39,990, Ultra £40,990, with the PowerX range-extender at £34,990. Battery/range splits are 58.2 kWh / 276 mi and 71.1 kWh / 323 mi, with DC charging at 193 kW and 236 kW respectively. Reported by AM-online and Fleet News (13 Nov) from the UK launch event, where deliveries were confirmed for 2027.",
+        "UK pricing is now published, superseding the 12 Nov entry's 'price still unconfirmed' note — the £33k–£40k trade figures it flagged as analyst guesses were in the right range but not the official ladder. Official figures: Long Range £35,990, AWD £39,990, Ultra £40,990, with the PowerX range-extender at £34,990. Battery/range splits are 58.2 kWh / 276 mi and 71.1 kWh / 323 mi, with DC charging at 193 kW and 236 kW respectively. Reported by AM-online and Fleet News (13 Nov) from the UK launch event, where deliveries were confirmed for 2027. A 14 Nov GlobalChinaEV recut, working from the same release, instead quotes a £32,990 starting figure and an SR trim; the official ladder above lists none, so treat the exact base UK price as contested.",
       source: 'AM-online (UK) / Fleet News (UK)',
       url: 'https://xpev.net/global/united-kingdom/',
     },
