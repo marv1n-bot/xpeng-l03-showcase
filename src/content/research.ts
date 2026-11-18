@@ -105,6 +105,22 @@ export const research = {
 
   news: [
     {
+      date: '17 Nov 2026',
+      headline: 'Investor call: 2027 overseas volume to at least double; L03 has booked "less than a full quarter" of deliveries',
+      summary:
+        "On the 17 Nov investor call XPeng guided 2027 overseas volume to at least double year-on-year and said NGP on VLA 2.0 would reach Europe next year — consistent with the Q1 2027 EU rollout already tracked. Brian Gu cautioned that the L03 has contributed \"less than a full quarter of deliveries this year\", a reminder that current overseas order noise is not yet a full-year run-rate. Same-day Q3 results (electrive): revenue above \u20ac3bn on 118,390 deliveries, with Q4 guidance of 169,000-174,000 units. Company-level guidance; no new NL pricing or timing.",
+      source: 'EVConduit / electrive / xpeng.guru',
+      url: 'https://evconduit.com/',
+    },
+    {
+      date: '16 Nov 2026',
+      headline: 'Germany — XPeng expects only ~5% of L03 buyers to take the PowerX range-extender',
+      summary:
+        "24auto.de ran the Cascais first drive as a \"PowerX Fahrbericht\" on 16 Nov — the same SP-X syndicated copy already carried by other German titles, so not new reporting. The one new datapoint is a market expectation: XPeng reckons only about 5% of German L03 buyers will choose the PowerX EREV, leaving the BEV ladder (from \u20ac35,600 in Germany) as the volume proposition. Consistent with the PowerX being a mainstream-priced choice only in Belgium, and absent from the Dutch configurator.",
+      source: '24auto.de (SP-X syndication)',
+      url: 'https://www.24auto.de/',
+    },
+    {
       date: '13 Nov 2026',
       headline: 'Brian Gu: UK government talks, open to a local factory, "two or three years" to the premium UK goal',
       summary:
