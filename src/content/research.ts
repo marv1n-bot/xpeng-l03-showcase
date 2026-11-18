@@ -114,6 +114,14 @@ export const research = {
     },
     {
       date: '16 Nov 2026',
+      headline: 'Brian Gu at UK launch: NGP used for "over half" of Chinese owners\' driving; Australia NGP targeted 2027',
+      summary:
+        "Speaking at the UK launch, Brian Gu said XPeng owners in China use the NGP driver-assistance system for over half of their driving distance — no measurement period or fleet scope was given, so treat it as a headline adoption claim rather than an audited metric. The same briefing put Australia's NGP rollout at 2027, tied to the L03 AWD Performance Ultra (A$53,900, in dealers from December), and restated VLA 2.0's 30-second context / 6-second prediction window. XPeng's Grimaldi was explicit that this is not autonomy: \"So it's not full autonomous driving.\" NGP on the L03 remains a Level 2+ system.",
+      source: 'The Daily Car News',
+      url: 'https://thedailycar.news/story/2026-11-16-xpeng-says-chinese-drivers-use-its-ngp-assistance-system-for-over-half-t--5c49ad7c',
+    },
+    {
+      date: '16 Nov 2026',
       headline: 'Germany — XPeng expects only ~5% of L03 buyers to take the PowerX range-extender',
       summary:
         "24auto.de ran the Cascais first drive as a \"PowerX Fahrbericht\" on 16 Nov — the same SP-X syndicated copy already carried by other German titles, so not new reporting. The one new datapoint is a market expectation: XPeng reckons only about 5% of German L03 buyers will choose the PowerX EREV, leaving the BEV ladder (from \u20ac35,600 in Germany) as the volume proposition. Consistent with the PowerX being a mainstream-priced choice only in Belgium, and absent from the Dutch configurator.",
