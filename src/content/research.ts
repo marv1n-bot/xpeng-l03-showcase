@@ -105,6 +105,30 @@ export const research = {
 
   news: [
     {
+      date: '19 Nov 2026',
+      headline: '25 Nov AI Day — first public demo of a new VLA capability, media drives with no safety operator',
+      summary:
+        "XPeng has scheduled an AI Day for 25 November at which it says it will publicly demonstrate a new VLA capability, with media test drives run with no safety operator in the driver's seat, plus a live IRON interaction. Reported via xpev.net from Yu Tao's Weibo posts of 10-16 November. It concerns the same VLA 2.0 stack the L03 Ultra is specified to get, but it is an announcement of a future event rather than an L03 launch, delivery, price or approval milestone - and a manufacturer demonstration is not evidence of a production approval. European VLA 2.0 activation remains guided for Q1 2027.",
+      source: 'xpev.net (Yu Tao, Weibo)',
+      url: 'https://xpev.net/china/2026-11-19-cn-ai-day-live-iron-turing/',
+    },
+    {
+      date: '18 Nov 2026',
+      headline: 'Germany — Handelsblatt drives the L03 PowerX (EREV) in Cascais; >1,000 km combined claimed',
+      summary:
+        "Handelsblatt published a first drive of the L03 PowerX range-extender in Cascais on 18 Nov, framing it as XPeng's answer to range anxiety: a REEV with a claimed combined range above 1,000 km, sitting alongside the BEV line XPeng already sells in Germany from \u20ac35,600. The PowerX price is not stated in the freely readable part of the piece (the article is partly behind a paywall), so use the German PowerX figure already documented on this page rather than inferring one from it. A mainstream German business daily reviewing the car is the notable part; no new NL pricing or timing.",
+      source: 'Handelsblatt (DE)',
+      url: 'https://www.handelsblatt.com/mobilitaet/motor/l03-powerx-mit-diesem-elektroauto-will-xpeng-die-reichweitenangst-besiegen/100270439.html',
+    },
+    {
+      date: '18 Nov 2026',
+      headline: 'Egypt — L03 REEV "arriving within days" via exclusive distributor Raya Auto',
+      summary:
+        "Egyptian outlets reported on 18 Nov that the L03 REEV is due to arrive \"within days\" through exclusive local distributor Raya Auto, which would make it XPeng's tenth model in the market; pricing is to be announced at the reveal. Specs restated in the coverage (178 kW motor, 37.2 kWh pack, 215 km EV-only, 1,017 km combined, 6.8 s 0-100) match the PowerX figures tracked elsewhere. Regional/aggregator-tier reporting with no price yet - no read-through for European or Dutch pricing and timing.",
+      source: 'Masrawy / InstaDrive EG',
+      url: 'https://www.masrawy.com/autos/autos_news/details/2026/11/18/3080706/',
+    },
+    {
       date: '17 Nov 2026',
       headline: 'Investor call: 2027 overseas volume to at least double; L03 has booked "less than a full quarter" of deliveries',
       summary:
