@@ -105,6 +105,14 @@ export const research = {
 
   news: [
     {
+      date: '21 Nov 2026',
+      headline: 'Dutch registrations climb to eighteen L03s — six in the past week',
+      summary:
+        "RDW registration data (last checked 20 November) counts 18 L03s on Dutch plates since first registrations began on 30 October, six of them added in the preceding seven days — a clear step up from the six cars logged on 4 November. With NL customer deliveries still unannounced, the register reads as press, demonstrator and dealer stock arriving ahead of retail handover. Counts come from EVStats/Kentekenradar views of the RDW register and move daily.",
+      source: 'EVStats.nl / Kentekenradar (RDW)',
+      url: 'https://evstats.nl/brands/xpeng/models/l03',
+    },
+    {
       date: '19 Nov 2026',
       headline: '25 Nov AI Day — first public demo of a new VLA capability, media drives with no safety operator',
       summary:
