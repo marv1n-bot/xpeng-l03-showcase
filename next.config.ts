@@ -12,7 +12,13 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: '/:path(^(?!_next/|images/|favicon.ico).*$)',
+        source: '/',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' },
+        ],
+      },
+      {
+        source: '/research',
         headers: [
           { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' },
         ],
