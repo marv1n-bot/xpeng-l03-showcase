@@ -44,9 +44,37 @@ export interface ReviewItem {
 }
 
 export const research = {
-  "updated": "November 2026",
+  "updated": "December 2026",
   "intro": "Ongoing notes on how the L03 (marketed in China as the Mona L03) is landing in the real world — reception, rollout news, how specs shift by market, and what's still unconfirmed. Compiled from public reporting; not affiliated with Xpeng. Curb weight, drive modes and towing figures are now confirmed against the official English L03 user manual (vehicle system V6.3.2).",
   "news": [
+    {
+      "date": "31 Dec 2026",
+      "headline": "L03 passes 34,000 overseas orders in four months; France €34,990 vs 123,800 yuan in China",
+      "summary": "eletric-vehicles.com reports XPENG saying its average selling price abroad tops $42,300 and reaches $47,600 in Europe, with the L03 cited as a drag on that average: it starts at €34,990 in France while selling in China as the Mona L03 from 123,800 yuan (~$18,500), and has drawn 34,000+ orders outside China in four months. A single-outlet report of company-level pricing commentary rather than a new L03 spec or Dutch figure.",
+      "source": "eletric-vehicles.com",
+      "url": "https://eletric-vehicles.com/xpeng/xpeng-says-average-price-abroad-tops-42300-reaching-47600-in-europe/"
+    },
+    {
+      "date": "30 Dec 2026",
+      "headline": "Norway — XPeng sets December registration record; more than half were L03s",
+      "summary": "EV Powered reports XPENG registered 1,562 cars in Norway in the first 28 days of December — a company record, including 300 in a single day — as buyers raced a January EV tax change. More than half were L03 coupe SUVs, which the piece says are heading to the UK in 2027; its UK boss restates a target of becoming the UK's No.1 premium EV brand by 2028 with the L03 and G9L. A Norway sales datapoint; the UK timing line repeats what the page already tracks.",
+      "source": "EV Powered (UK)",
+      "url": "https://evpowered.co.uk/news/xpeng-norway-record-december-ev-tax-change/"
+    },
+    {
+      "date": "30 Dec 2026",
+      "headline": "NGP free for existing European L03 Ultra owners; paid subscription from Q2 2027",
+      "summary": "EV Actueel (NL) reports XPENG will activate NGP at no cost for existing European Ultra cars and early Ultra orders. It requires the two-Turing-chip hardware (750 TOPS each), leaving the G6, G9 and P7+ excluded for now because of their different hardware; a paid subscription is planned from Q2 2027. A Dutch-language recut of xpeng.guru's 24 Dec report — new for Dutch readers, not a separate announcement.",
+      "source": "EV Actueel (NL) / xpeng.guru",
+      "url": "https://www.evactueel.nl/articles/xpeng-ngp-ultra-kopers-krijgen-assistentie-gratis"
+    },
+    {
+      "date": "24 Dec 2026",
+      "headline": "L03 Ultra now built with two Turing chips instead of three",
+      "summary": "xpeng.guru reports, citing an XPENG Denmark customer email, that L03 Ultras built up to 30 Nov 2026 carry three Turing chips while cars built from 1 Dec carry two, with driver-assistance compute still quoted at 1,500 TOPS. The two-chip / 1,500 TOPS line matches the Chinese trim breakdown of the Ultra SE tracked below (see Rumors), but there is no official XPENG statement yet — check the build date before assuming a particular car's chip count.",
+      "source": "xpeng.guru (secondary/cross-check)",
+      "url": "https://xpeng.guru/news/l03-ultra-two-turing-chips/"
+    },
     {
       "date": "21 Nov 2026",
       "headline": "Dutch registrations climb to eighteen L03s — six in the past week",
@@ -88,34 +116,6 @@ export const research = {
       "summary": "Speaking at the UK launch, Brian Gu said XPeng owners in China use the NGP driver-assistance system for over half of their driving distance — no measurement period or fleet scope was given, so treat it as a headline adoption claim rather than an audited metric. The same briefing put Australia's NGP rollout at 2027, tied to the L03 AWD Performance Ultra (A$53,900, in dealers from December), and restated VLA 2.0's 30-second context / 6-second prediction window. XPeng's Grimaldi was explicit that this is not autonomy: \"So it's not full autonomous driving.\" NGP on the L03 remains a Level 2+ system.",
       "source": "The Daily Car News",
       "url": "https://thedailycar.news/story/2026-11-16-xpeng-says-chinese-drivers-use-its-ngp-assistance-system-for-over-half-t--5c49ad7c"
-    },
-    {
-      "date": "16 Nov 2026",
-      "headline": "Germany — XPeng expects only ~5% of L03 buyers to take the PowerX range-extender",
-      "summary": "24auto.de ran the Cascais first drive as a \"PowerX Fahrbericht\" on 16 Nov — the same SP-X syndicated copy already carried by other German titles, so not new reporting. The one new datapoint is a market expectation: XPeng reckons only about 5% of German L03 buyers will choose the PowerX EREV, leaving the BEV ladder (from €35,600 in Germany) as the volume proposition. Consistent with the PowerX being a mainstream-priced choice only in Belgium, and absent from the Dutch configurator.",
-      "source": "24auto.de (SP-X syndication)",
-      "url": "https://www.24auto.de/"
-    },
-    {
-      "date": "13 Nov 2026",
-      "headline": "Brian Gu: UK government talks, open to a local factory, \"two or three years\" to the premium UK goal",
-      "summary": "XPeng's vice-chairman and president Brian Gu told The Independent (13 Nov) that the company has held talks with the UK government and is open to building cars in the UK or Europe — \"we invest where customers need it\" — while putting a \"two or three years\" timescale on its goal of becoming the UK's No.1 premium EV brand. On the former UK distributor he said, \"I don't think they were doing enough.\" Intent and positioning rather than a commitment: no factory location, timeline or investment figure was given, and UK L03 deliveries remain an import proposition guided for 2027.",
-      "source": "The Independent (via xpev.net)",
-      "url": "https://xpev.net/global/2026-11-13-gb-gu-government-talks/"
-    },
-    {
-      "date": "13 Nov 2026",
-      "headline": "Context — G9L lands in NL; Germany and Israel each top 1,000 October registrations",
-      "summary": "EVStats' launch watch shows the G9L — the L03's larger stablemate — newly registering in the Netherlands from 10 November, 17 cars in its first week. Separately, XPulse reports Germany and Israel each passed 1,000 XPeng registrations in October, the first month two markets did so at once. Brand- and sibling-level rollout context rather than an L03 datapoint, logged because the G9L shares the L03's showroom and European ramp.",
-      "source": "EVStats.nl / XPulse (via xpev.net)",
-      "url": "https://evstats.nl/brands/xpeng"
-    },
-    {
-      "date": "12 Nov 2026",
-      "headline": "Czechia — L03 and G9L debut at e-Salon Prague; L03 orders open, deliveries mid-November",
-      "summary": "XPeng debuted the L03 and G9L at e-Salon in Prague and opened L03 orders in Czechia, with local customer deliveries due mid-November 2026. XPeng representative Petr Lechtý confirmed NGP on VLA 2.0 is set to reach Europe in Q1 2027. Reported by CarNewsChina (12 Nov) and recut by ANTARA (14 Nov) — a new EU market for the L03, with no read-through for Dutch pricing or timing.",
-      "source": "CarNewsChina / ANTARA",
-      "url": "https://carnewschina.com/"
     }
   ],
   "specsByMarket": [
@@ -332,6 +332,15 @@ export const research = {
     "headline": "Published drives and ride-alongs so far — mostly first impressions rather than extended road tests.",
     "items": [
       {
+        "date": "31 Dec 2026",
+        "dateIso": "2026-12-31",
+        "outlet": "AutoGids (BE)",
+        "author": "AutoGids",
+        "kind": "Hands-on test drive",
+        "summary": "Belgian detailed test of the L03 AWD Performance, scored 17.15/20 and framed as XPENG's rational European entry model: 4.65 m long on a 2.85 m wheelbase, designed for Europe from the start and prioritising AI, smart tech and comfort over an 800 V architecture, air suspension or matrix lights.",
+        "url": "https://www.autogids.be/autotests/gedetailleerde-test/xpeng-l03-awd-performance-slimme-aanpak.html"
+      },
+      {
         "date": "29 Oct 2026",
         "outlet": "Handelsblatt (DE)",
         "author": "Rudolf Huber",
@@ -518,7 +527,7 @@ export const research = {
     },
     {
       "title": "Ultra trim chip count: two Turing chips vs three",
-      "detail": "A Chinese trim breakdown (11 Nov) describes the Ultra SE as two Turing chips (~1,500 TOPS) running full VLA 2.0 from the factory, and the Max as a single chip (~750 TOPS) getting distilled VLA by OTA, without destination-free roaming. That sits against the 3-chip / 2,250 TOPS Ultra figure tracked from Computer Weekly (16 Oct) and the Philippines listing. Unresolved: could be a market or model-year difference (Ultra vs Ultra SE), so the per-trim chip count should not be stated as settled.",
+      "detail": "A Chinese trim breakdown (11 Nov) describes the Ultra SE as two Turing chips (~1,500 TOPS) running full VLA 2.0 from the factory, and the Max as a single chip (~750 TOPS) getting distilled VLA by OTA, without destination-free roaming. That sits against the 3-chip / 2,250 TOPS Ultra figure tracked from Computer Weekly (16 Oct) and the Philippines listing. xpeng.guru reported on 24 Dec, citing an XPENG Denmark customer email, that L03 Ultras built from 1 Dec 2026 carry two Turing chips instead of three (driver aid still quoted at 1,500 TOPS) — consistent with the two-chip description, but still without an official XPENG statement, so the chip count per build should not be stated as settled.",
       "confidence": "Unresolved"
     },
     {
@@ -793,6 +802,26 @@ export const research = {
     {
       "label": "xpeng.guru — EU lineup page (Bosch vs Turing ADAS tiering, revised EU figures)",
       "url": "https://xpeng.guru/lineup/xpeng-l03/"
+    },
+    {
+      "label": "xpeng.guru — L03 Ultra built with two Turing chips, 24 Dec 2026",
+      "url": "https://xpeng.guru/news/l03-ultra-two-turing-chips/"
+    },
+    {
+      "label": "EV Powered (UK) — XPeng Norway registration record, 30 Dec 2026",
+      "url": "https://evpowered.co.uk/news/xpeng-norway-record-december-ev-tax-change/"
+    },
+    {
+      "label": "EV Actueel (NL) — NGP free for Ultra buyers, 30 Dec 2026",
+      "url": "https://www.evactueel.nl/articles/xpeng-ngp-ultra-kopers-krijgen-assistentie-gratis"
+    },
+    {
+      "label": "eletric-vehicles.com — XPENG overseas average pricing, 31 Dec 2026",
+      "url": "https://eletric-vehicles.com/xpeng/xpeng-says-average-price-abroad-tops-42300-reaching-47600-in-europe/"
+    },
+    {
+      "label": "AutoGids (BE) — XPeng L03 AWD Performance detailed test, 31 Dec 2026",
+      "url": "https://www.autogids.be/autotests/gedetailleerde-test/xpeng-l03-awd-performance-slimme-aanpak.html"
     }
   ]
 } as const;
