@@ -44,9 +44,23 @@ export interface ReviewItem {
 }
 
 export const research = {
-  "updated": "December 2026",
+  "updated": "January 2027",
   "intro": "Ongoing notes on how the L03 (marketed in China as the Mona L03) is landing in the real world — reception, rollout news, how specs shift by market, and what's still unconfirmed. Compiled from public reporting; not affiliated with Xpeng. Curb weight, drive modes and towing figures are now confirmed against the official English L03 user manual (vehicle system V6.3.2).",
   "news": [
+    {
+      "date": "2 Jan 2027",
+      "headline": "Norway — bil24.no tests the L03 AWD Performance Ultra; towbar pushes entry price to 309,800 kr",
+      "summary": "bil24.no's Hans Vidar Levinsen (nybiltester.no) published a test of the L03 AWD Performance Ultra on 2 Jan, from the Swiss launch drive. Norwegian pricing in the piece: the range opens at 299,900 kr, but every L03 coming to Norway is ordered with the 9,900 kr towbar, so the effective start is 309,800 kr; AWD Performance is 392,275 kr and Ultra 442,275 kr with towbar (417,275 kr on a campaign). Praise for the active noise cancellation, sound system and large head-up display; criticism for limited seat adjustment, small screen fonts and a 367 L boot with a high floor.",
+      "source": "bil24.no (NO)",
+      "url": "https://bil24.no/xpeng-l03-awd-performance-ultra-leverer-solid-i-forhold-til-prisen"
+    },
+    {
+      "date": "2 Jan 2027",
+      "headline": "Indonesia — L03 launch expected 20–29 January; price indicated under Rp599 million",
+      "summary": "telisik.id reports the Indonesian L03 launch is expected in the window 20–29 January 2027, after a pre-launch event in Nusa Dua, Bali on 7 December 2026. The date is a company estimate rather than a locked schedule; the price is projected at Rp500 jutaan and confirmed below Rp599 million, with the final figure to be announced at launch. The same coverage notes a planned local CKD assembly (Handal). Indonesian-market reporting, with no read-through for European or Dutch pricing and timing.",
+      "source": "telisik.id (ID) / otobisnis.id",
+      "url": "https://telisik.id/article/xpeng-l03-meluncur-20-29-januari-harga-di-bawah-rp600-juta-5Dppp"
+    },
     {
       "date": "31 Dec 2026",
       "headline": "L03 passes 34,000 overseas orders in four months; France €34,990 vs 123,800 yuan in China",
@@ -102,20 +116,6 @@ export const research = {
       "summary": "Egyptian outlets reported on 18 Nov that the L03 REEV is due to arrive \"within days\" through exclusive local distributor Raya Auto, which would make it XPeng's tenth model in the market; pricing is to be announced at the reveal. Specs restated in the coverage (178 kW motor, 37.2 kWh pack, 215 km EV-only, 1,017 km combined, 6.8 s 0-100) match the PowerX figures tracked elsewhere. Regional/aggregator-tier reporting with no price yet - no read-through for European or Dutch pricing and timing.",
       "source": "Masrawy / InstaDrive EG",
       "url": "https://www.masrawy.com/autos/autos_news/details/2026/11/18/3080706/"
-    },
-    {
-      "date": "17 Nov 2026",
-      "headline": "Investor call: 2027 overseas volume to at least double; L03 has booked \"less than a full quarter\" of deliveries",
-      "summary": "On the 17 Nov investor call XPeng guided 2027 overseas volume to at least double year-on-year and said NGP on VLA 2.0 would reach Europe next year — consistent with the Q1 2027 EU rollout already tracked. Brian Gu cautioned that the L03 has contributed \"less than a full quarter of deliveries this year\", a reminder that current overseas order noise is not yet a full-year run-rate. Same-day Q3 results (electrive): revenue above €3bn on 118,390 deliveries, with Q4 guidance of 169,000-174,000 units. Company-level guidance; no new NL pricing or timing.",
-      "source": "EVConduit / electrive / xpeng.guru",
-      "url": "https://evconduit.com/"
-    },
-    {
-      "date": "16 Nov 2026",
-      "headline": "Brian Gu at UK launch: NGP used for \"over half\" of Chinese owners' driving; Australia NGP targeted 2027",
-      "summary": "Speaking at the UK launch, Brian Gu said XPeng owners in China use the NGP driver-assistance system for over half of their driving distance — no measurement period or fleet scope was given, so treat it as a headline adoption claim rather than an audited metric. The same briefing put Australia's NGP rollout at 2027, tied to the L03 AWD Performance Ultra (A$53,900, in dealers from December), and restated VLA 2.0's 30-second context / 6-second prediction window. XPeng's Grimaldi was explicit that this is not autonomy: \"So it's not full autonomous driving.\" NGP on the L03 remains a Level 2+ system.",
-      "source": "The Daily Car News",
-      "url": "https://thedailycar.news/story/2026-11-16-xpeng-says-chinese-drivers-use-its-ngp-assistance-system-for-over-half-t--5c49ad7c"
     }
   ],
   "specsByMarket": [
@@ -331,6 +331,15 @@ export const research = {
   "reviews": {
     "headline": "Published drives and ride-alongs so far — mostly first impressions rather than extended road tests.",
     "items": [
+      {
+        "date": "2 Jan 2027",
+        "dateIso": "2027-01-02",
+        "outlet": "bil24.no (NO)",
+        "author": "Hans Vidar Levinsen",
+        "kind": "Hands-on test drive",
+        "summary": "Norwegian test of the L03 AWD Performance Ultra, driven at the Swiss launch event; the entry RWD was not available to drive. Notes Norway pricing with the towbar that every Norwegian L03 is ordered with (9,900 kr): 309,800 kr entry, 392,275 kr AWD Performance, 442,275 kr Ultra (417,275 kr on campaign). Likes the active noise cancellation, sound system and large head-up display; dislikes limited seat adjustment, small screen fonts and the 367-litre boot's high floor. Verdict: delivers a lot for the price.",
+        "url": "https://bil24.no/xpeng-l03-awd-performance-ultra-leverer-solid-i-forhold-til-prisen"
+      },
       {
         "date": "31 Dec 2026",
         "dateIso": "2026-12-31",
@@ -822,6 +831,14 @@ export const research = {
     {
       "label": "AutoGids (BE) — XPeng L03 AWD Performance detailed test, 31 Dec 2026",
       "url": "https://www.autogids.be/autotests/gedetailleerde-test/xpeng-l03-awd-performance-slimme-aanpak.html"
+    },
+    {
+      "label": "bil24.no (NO) — XPeng L03 AWD Performance Ultra test, 2 Jan 2027",
+      "url": "https://bil24.no/xpeng-l03-awd-performance-ultra-leverer-solid-i-forhold-til-prisen"
+    },
+    {
+      "label": "telisik.id (ID) — XPeng L03 Indonesia launch window, 2 Jan 2027",
+      "url": "https://telisik.id/article/xpeng-l03-meluncur-20-29-januari-harga-di-bawah-rp600-juta-5Dppp"
     }
   ]
 } as const;
